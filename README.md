@@ -1,45 +1,38 @@
-# Hi, I'm Thanvish 👋
+# Hi, I'm Thanvish Reddy 👋
 
-[![GitHub followers](https://img.shields.io/github/followers/thanvish21?style=social)](https://github.com/thanvish21)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?style=flat&logo=linkedin)](https://linkedin.com)
+**B.Tech Computer Science (Data Science) · SRM Institute of Science and Technology**
 
-**B.Tech CSE (Data Science) @ SRMIST** | Full-Stack Systems, AI/ML Infrastructure & Developer Tools.
+I build developer tools, Linux utilities and AI evaluation infrastructure. I'm interested in practical software engineering, open-source collaboration and making tools easier to use.
 
----
+[Portfolio](https://thanvish-portfolio.vercel.app) · [GitHub](https://github.com/thanvish21)
 
-## 🌟 Featured Projects & Infrastructure
+## Selected projects
 
-| Project | Description | Tech Stack |
-| :--- | :--- | :--- |
-| [**srm-wifi-daemon**](https://github.com/thanvish21/srm-wifi-daemon) | Autonomous 802.1X keep-alive & 24h auth manager with zero-drop campus networking. | `Python` `Systemd` `NetworkManager` |
-| [**ThemeVerse**](https://github.com/thanvish21/themeverse) | 195 cartoon & anime themes for 10 dev tools — one `install.sh`, whole stack matches. | `Shell` `CSS` `Lua` |
-| [**Prompt-VCS**](https://github.com/thanvish21/prompt-vcs) | Version control, A/B testing & auto-rollback for LLM prompts and evals. | `TypeScript` `Node.js` `FastAPI` |
-| [**LLM Judge CI**](https://github.com/thanvish21/llm-judge-ci) | LLM evaluations in CI/CD pipelines — blocks PR merges on model quality regressions. | `Python` `GitHub Actions` |
-| [**Local Toxic Block**](https://github.com/thanvish21/local-toxic-block) | Ultra-fast offline LLM guardrail: credentials, PII & prompt injection blocking. | `Rust` `Python` `ONNX` |
-| [**Dynamic Island Desktop**](https://github.com/thanvish21/dynamic-island) | Interactive desktop island for Linux & Windows with real-time hardware telemetry. | `Tauri 2.0` `Svelte 5` `Rust` |
-| [**Claude Config**](https://github.com/thanvish21/claude-config) | Multi-agent autonomous AI orchestration suite with specialized GSD & HyperResearch skills. | `TypeScript` `Claude Code` `MCP` |
+| Project | What it does |
+| --- | --- |
+| [Dynamic Island](https://github.com/thanvish21/dynamic-island) | Cross-platform desktop widget for media controls and system monitoring, built with Tauri, Svelte and Rust. |
+| [ThemeVerse](https://github.com/thanvish21/themeverse) | 195 themes across 10 developer tools. [Browse the live preview](https://thanvish21.github.io/themeverse/). |
+| [SRM Wi-Fi Daemon](https://github.com/thanvish21/srm-wifi-daemon) | Python and systemd utility for monitoring and recovering campus Wi-Fi connectivity. |
+| [Prompt-VCS](https://github.com/thanvish21/prompt-vcs) | Prompt versioning, A/B experiments and rollback gates. |
+| [LLM Judge CI](https://github.com/thanvish21/llm-judge-ci) | Evaluation harness and regression checks for LLM applications in CI. |
+| [Local Toxic Block](https://github.com/thanvish21/local-toxic-block) | Offline text scanning and redaction for credentials, personal information and prompt-injection patterns. |
 
----
+## Open-source contributions
 
-## 🛠️ Tech Stack & Tooling
+| Upstream project | Contribution |
+| --- | --- |
+| pyensembl | [#526 — JSON output for the list command](https://github.com/openvax/pyensembl/pull/526) · Merged |
+| tracon | [#5 — JSON snapshot output for scripts and status bars](https://github.com/phalladar/tracon/pull/5) · Merged |
+| CoreTrace | [#165 — Remove unused header](https://github.com/CoreTrace/coretrace/pull/165) · Merged |
 
-```bash
-Languages    : Python, TypeScript, Rust, Go, C/C++, Bash, SQL
-AI / ML      : PyTorch, Hugging Face, LangChain, RAG Systems, Agentic Workflows
-Systems      : Linux (Kali / Debian), Systemd, Docker, Git, NetworkManager, Hyprland
-Backend      : FastAPI, Node.js, Starlette, Uvicorn, PostgreSQL, Redis
-```
+## Tools and interests
 
----
+- **Primary focus:** Python, Linux, Git and software engineering fundamentals.
+- **Exploring:** SQL, backend development, data science, AI evaluation and developer tooling.
+- **Project technologies:** FastAPI, systemd, GitHub Actions, TypeScript, Svelte, Rust and Tauri.
 
-## ⚡ Active Research & Engineering Focus
+## Currently learning
 
-- **Agentic Autonomous Systems:** Multi-stage hierarchical agent orchestration and real-time reflex loops.
-- **Resilient Networking:** Low-overhead campus daemon architectures for continuous egress connectivity.
-- **Applied AI / Machine Learning:** Knowledge graphification (`/graphify`), deep academic synthesis (`/hyperresearch`), and synthetic data pipelines.
+Building stronger foundations in data structures, algorithms and databases while improving testing, documentation and maintainability across my projects.
 
----
-
-<div align="center">
-  <sub>Engineered with precision by <b>M V Thanvish Reddy</b></sub>
-</div>
+Open to internship opportunities and meaningful open-source collaboration.
