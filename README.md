@@ -1,34 +1,50 @@
 ![Thanvish Reddy · Backend systems and developer tools](assets/banner.svg)
 
-[![Portfolio](assets/portfolio.svg)](https://thanvish-portfolio.vercel.app/) [![Contact](assets/contact.svg)](https://thanvish-portfolio.vercel.app/#contact)
+<p align="center">
+  <strong>Computer Science &amp; Engineering · Data Science · SRMIST</strong>
+</p>
 
-## Hi, I’m Thanvish
+<p align="center">
+  <a href="https://thanvish-portfolio.vercel.app/"><img src="assets/portfolio.svg" alt="Portfolio" width="132"></a>
+  &nbsp;
+  <a href="https://thanvish-portfolio.vercel.app/#contact"><img src="assets/contact.svg" alt="Contact" width="132"></a>
+</p>
 
-I build backend services and developer tools in **Python and TypeScript**. I’m studying Computer Science and Engineering at SRMIST, where I specialize in Data Science.
+I build **Python and TypeScript** tools that help developers understand why a feature rolled out or why a prompt stopped working. I’m also building a way for students to practice oral programming exams in Telugu and English.
 
-I like working on questions that come up when software behaves unexpectedly. Why did one user get a new feature and another didn’t? Did a prompt change improve the answers we care about? Those questions led me to build tools for tracing decisions and testing changes.
+## Selected work
 
-## Three projects to explore
+<img align="left" src="assets/relay.svg" width="44" alt="">
 
-### [Relay Flags](https://github.com/thanvish21/relay-flags) · TypeScript
+**[Relay Flags ↗](https://github.com/thanvish21/relay-flags)** &nbsp; · &nbsp; `TypeScript`<br>
+Trace a feature flag decision back to the rule that matched. Try the [beta rollout example](https://github.com/thanvish21/relay-flags/blob/main/examples/flags.json) from the CLI.
 
-A feature flag engine that tells you which rule matched. In the [sample configuration](https://github.com/thanvish21/relay-flags/blob/main/examples/flags.json), the beta group gets semantic search. The CLI shows both the result and the rule responsible, so you can trace the decision without starting a server.
+<br clear="left">
 
-### [VivaMitra](https://github.com/thanvish21/vivamitra) · JavaScript, Node.js
+<img align="left" src="assets/voice.svg" width="44" alt="">
 
-I built VivaMitra so students can practice answering C programming questions out loud in **Telugu or English**. You can correct the transcript before submitting it, then see which key concepts you covered and which ones to revisit. The feedback comes from keyword matching, so it can miss a correct answer phrased differently.
+**[VivaMitra ↗](https://github.com/thanvish21/vivamitra)** &nbsp; · &nbsp; `Node.js`<br>
+Practice a C programming viva out loud in Telugu or English. Edit the transcript, then see which concepts you covered and which to revisit.
 
-### [Prompt VCS](https://github.com/thanvish21/prompt-vcs) · Python
+<br clear="left">
 
-A way to keep track of what changed between prompt versions. You can compare a candidate against the current version, inspect the evaluation results and roll back a change.
+<img align="left" src="assets/prompt.svg" width="44" alt="">
 
-## Smaller tools
+**[Prompt VCS ↗](https://github.com/thanvish21/prompt-vcs)** &nbsp; · &nbsp; `Python`<br>
+Compare two prompt versions on the same task. Review the scores before promoting a change or rolling it back.
 
-- [LLM Judge CI](https://github.com/thanvish21/llm-judge-ci) checks answers against a saved baseline and flags regressions in a pull request.
-- [Trendy](https://github.com/thanvish21/trendy) finds recently created GitHub repositories by language and ranks them by stars.
-- [Claude Loop](https://github.com/thanvish21/claude-loop) brings unfinished work from local Git repositories and coding sessions into one terminal view.
+<br clear="left">
 
-## Tools I use
+<details>
+<summary><strong>More developer tools</strong></summary>
+
+- [LLM Judge CI](https://github.com/thanvish21/llm-judge-ci) checks for drops in answer quality during pull requests.
+- [Trendy](https://github.com/thanvish21/trendy) finds new GitHub repositories by language and ranks them by stars.
+- [Claude Loop](https://github.com/thanvish21/claude-loop) collects unfinished work across local repositories and coding sessions.
+
+</details>
+
+## Toolkit
 
 ![Python · TypeScript · Node.js · Git · GitHub Actions](assets/tools.svg)
 
@@ -36,8 +52,4 @@ A way to keep track of what changed between prompt versions. You can compare a c
 
 ![Contribution calendar covering 26 weeks](assets/activity.svg)
 
-<sub>Each square represents one day. Blue marks 1–9 contributions and violet marks 10 or more.</sub>
-
----
-
-I’d love to hear from people building developer tools or learning apps for Indian languages. [Get in touch](https://thanvish-portfolio.vercel.app/#contact).
+<p align="center"><sub>Each square represents a day · Blue for 1–9 contributions · Violet for 10+</sub></p>
