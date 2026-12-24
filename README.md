@@ -1,45 +1,32 @@
-# Hi, I'm Thanvish 👋
+![Thanvish Reddy · Backend systems and developer tools](assets/banner.svg)
 
-[![GitHub followers](https://img.shields.io/github/followers/thanvish21?style=social)](https://github.com/thanvish21)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?style=flat&logo=linkedin)](https://linkedin.com)
+[![Portfolio](assets/portfolio.svg)](https://thanvish-portfolio.vercel.app/) [![Contact](assets/contact.svg)](https://thanvish-portfolio.vercel.app/#contact)
 
-**B.Tech CSE (Data Science) @ SRMIST** | Full-Stack Systems, AI/ML Infrastructure & Developer Tools.
+I’m **M V Thanvish Reddy**, a B.Tech Computer Science student specializing in Data Science at SRMIST. I build tools that explain their decisions, from the rule that selected a feature flag to the concepts a student missed in a spoken answer.
 
----
+Right now I’m working on Telugu and English viva practice. I’m also exploring how to test changes to prompts before releasing them.
 
-## 🌟 Featured Projects & Infrastructure
+## Selected work
 
-| Project | Description | Tech Stack |
-| :--- | :--- | :--- |
-| [**srm-wifi-daemon**](https://github.com/thanvish21/srm-wifi-daemon) | Autonomous 802.1X keep-alive & 24h auth manager with zero-drop campus networking. | `Python` `Systemd` `NetworkManager` |
-| [**ThemeVerse**](https://github.com/thanvish21/themeverse) | 195 cartoon & anime themes for 10 dev tools — one `install.sh`, whole stack matches. | `Shell` `CSS` `Lua` |
-| [**Prompt-VCS**](https://github.com/thanvish21/prompt-vcs) | Version control, A/B testing & auto-rollback for LLM prompts and evals. | `TypeScript` `Node.js` `FastAPI` |
-| [**LLM Judge CI**](https://github.com/thanvish21/llm-judge-ci) | LLM evaluations in CI/CD pipelines — blocks PR merges on model quality regressions. | `Python` `GitHub Actions` |
-| [**Local Toxic Block**](https://github.com/thanvish21/local-toxic-block) | Ultra-fast offline LLM guardrail: credentials, PII & prompt injection blocking. | `Rust` `Python` `ONNX` |
-| [**Dynamic Island Desktop**](https://github.com/thanvish21/dynamic-island) | Interactive desktop island for Linux & Windows with real-time hardware telemetry. | `Tauri 2.0` `Svelte 5` `Rust` |
-| [**Claude Config**](https://github.com/thanvish21/claude-config) | Multi-agent autonomous AI orchestration suite with specialized GSD & HyperResearch skills. | `TypeScript` `Claude Code` `MCP` |
+| Project | What to look for |
+| --- | --- |
+| [Relay Flags](https://github.com/thanvish21/relay-flags) | Trace a TypeScript feature decision through ordered rules, stable percentage rollouts and an audit log. |
+| [VivaMitra](https://github.com/thanvish21/vivamitra) | Practice C out loud in Telugu or English. Edit the transcript and compare covered concepts with a model answer. |
+| [Prompt VCS](https://github.com/thanvish21/prompt-vcs) | Compare two versions of a prompt and inspect the criteria for promotion or rollback. |
+| [LLM Judge CI](https://github.com/thanvish21/llm-judge-ci) | Check a set of answers against a saved baseline and fail CI when scores regress. |
+| [Trendy](https://github.com/thanvish21/trendy) | Find recently created repositories in one GitHub API request using only the Python standard library. |
+| [Claude Loop](https://github.com/thanvish21/claude-loop) | Bring unfinished work across local Git repositories and coding sessions into one terminal view. |
 
----
+## Toolkit
 
-## 🛠️ Tech Stack & Tooling
+![Python · TypeScript · Node.js · Git · GitHub Actions](assets/tools.svg)
 
-```bash
-Languages    : Python, TypeScript, Rust, Go, C/C++, Bash, SQL
-AI / ML      : PyTorch, Hugging Face, LangChain, RAG Systems, Agentic Workflows
-Systems      : Linux (Kali / Debian), Systemd, Docker, Git, NetworkManager, Hyprland
-Backend      : FastAPI, Node.js, Starlette, Uvicorn, PostgreSQL, Redis
-```
+## Activity
+
+![GitHub contribution calendar for the most recent 26 calendar weeks at refresh time](assets/activity.svg)
+
+<sub>Each square represents one day. Blue marks 1–9 contributions and violet marks 10 or more.</sub>
 
 ---
 
-## ⚡ Active Research & Engineering Focus
-
-- **Agentic Autonomous Systems:** Multi-stage hierarchical agent orchestration and real-time reflex loops.
-- **Resilient Networking:** Low-overhead campus daemon architectures for continuous egress connectivity.
-- **Applied AI / Machine Learning:** Knowledge graphification (`/graphify`), deep academic synthesis (`/hyperresearch`), and synthetic data pipelines.
-
----
-
-<div align="center">
-  <sub>Engineered with precision by <b>M V Thanvish Reddy</b></sub>
-</div>
+Interested in developer tooling or bilingual learning? [Get in touch](https://thanvish-portfolio.vercel.app/#contact).
