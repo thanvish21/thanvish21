@@ -2,31 +2,42 @@
 
 [![Portfolio](assets/portfolio.svg)](https://thanvish-portfolio.vercel.app/) [![Contact](assets/contact.svg)](https://thanvish-portfolio.vercel.app/#contact)
 
-I’m **M V Thanvish Reddy**, a B.Tech Computer Science student specializing in Data Science at SRMIST. I build tools that explain their decisions, from the rule that selected a feature flag to the concepts a student missed in a spoken answer.
+## Hi, I’m Thanvish
 
-Right now I’m working on Telugu and English viva practice. I’m also exploring how to test changes to prompts before releasing them.
+I build backend services and developer tools in **Python and TypeScript**. I’m studying Computer Science and Engineering at SRMIST, where I specialize in Data Science.
 
-## Selected work
+I like working on questions that come up when software behaves unexpectedly. Why did one user get a new feature and another didn’t? Did a prompt change improve the answers we care about? Those questions led me to build tools for tracing decisions and testing changes.
 
-| Project | What to look for |
-| --- | --- |
-| [Relay Flags](https://github.com/thanvish21/relay-flags) | Trace a TypeScript feature decision through ordered rules, stable percentage rollouts and an audit log. |
-| [VivaMitra](https://github.com/thanvish21/vivamitra) | Practice C out loud in Telugu or English. Edit the transcript and compare covered concepts with a model answer. |
-| [Prompt VCS](https://github.com/thanvish21/prompt-vcs) | Compare two versions of a prompt and inspect the criteria for promotion or rollback. |
-| [LLM Judge CI](https://github.com/thanvish21/llm-judge-ci) | Check a set of answers against a saved baseline and fail CI when scores regress. |
-| [Trendy](https://github.com/thanvish21/trendy) | Find recently created repositories in one GitHub API request using only the Python standard library. |
-| [Claude Loop](https://github.com/thanvish21/claude-loop) | Bring unfinished work across local Git repositories and coding sessions into one terminal view. |
+## Three projects to explore
 
-## Toolkit
+### [Relay Flags](https://github.com/thanvish21/relay-flags) · TypeScript
+
+A feature flag engine that tells you which rule matched. In the [sample configuration](https://github.com/thanvish21/relay-flags/blob/main/examples/flags.json), the beta group gets semantic search. The CLI shows both the result and the rule responsible, so you can trace the decision without starting a server.
+
+### [VivaMitra](https://github.com/thanvish21/vivamitra) · JavaScript, Node.js
+
+I built VivaMitra so students can practice answering C programming questions out loud in **Telugu or English**. You can correct the transcript before submitting it, then see which key concepts you covered and which ones to revisit. The feedback comes from keyword matching, so it can miss a correct answer phrased differently.
+
+### [Prompt VCS](https://github.com/thanvish21/prompt-vcs) · Python
+
+A way to keep track of what changed between prompt versions. You can compare a candidate against the current version, inspect the evaluation results and roll back a change.
+
+## Smaller tools
+
+- [LLM Judge CI](https://github.com/thanvish21/llm-judge-ci) checks answers against a saved baseline and flags regressions in a pull request.
+- [Trendy](https://github.com/thanvish21/trendy) finds recently created GitHub repositories by language and ranks them by stars.
+- [Claude Loop](https://github.com/thanvish21/claude-loop) brings unfinished work from local Git repositories and coding sessions into one terminal view.
+
+## Tools I use
 
 ![Python · TypeScript · Node.js · Git · GitHub Actions](assets/tools.svg)
 
-## Activity
+## GitHub activity
 
-![GitHub contribution calendar for the most recent 26 calendar weeks at refresh time](assets/activity.svg)
+![Contribution calendar covering 26 weeks](assets/activity.svg)
 
 <sub>Each square represents one day. Blue marks 1–9 contributions and violet marks 10 or more.</sub>
 
 ---
 
-Interested in developer tooling or bilingual learning? [Get in touch](https://thanvish-portfolio.vercel.app/#contact).
+I’d love to hear from people building developer tools or learning apps for Indian languages. [Get in touch](https://thanvish-portfolio.vercel.app/#contact).
